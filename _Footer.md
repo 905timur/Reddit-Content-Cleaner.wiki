@@ -1,1 +1,0 @@
-![Reddti Content Cleaner](rcc.svg)
